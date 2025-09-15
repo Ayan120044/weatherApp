@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Lobster&family=Dancing+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left">
+                <div class="logo-img"></div>
+                <p>SkyCast</p>
+            </div>
+            <div class="right">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass s-icon"></i>
+                    <input type="text" placeholder="city,country">
+                </div>
+                <div class="btn">Search</div>
+                <i class="fa-solid fa-rotate-right r-icon"></i>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="outerdiv">
+        <div id="main-container">
+            <div class="box one">
+                <h3 class="city">cityname</h3>
+                <h3>,</h3>
+                <h3 class="country">Canada</h3>
+                <h4 class="time">11:32  AM</h4>
+                <section class="main-sec">
+                    <div id="temp">
+                        <div class="waether-img"></div>
+                        <h1>32</h1>
+                        <h1>&deg;C</h1>
+                    </div>
+                    <div id="temp-subhead">
+                        <h4>Partly sunny</h4>
+                        <section class="coordinate">
+                            <section>
+                                <p class="lat">H32</p>
+                                <p> &deg; N </p>
+                            </section>
+                            <section>
+                                <p class="lon">H32</p>
+                                <p> &deg; E </p>
+                            </section>
+                        </section>
+                    </div>
+                </section>
+                <section class="more-info-sec">
+                <div class="more-info">
+                    <div class="info">
+                        <p>Wind Direction</p>
+                        <h4 class="wind-dir">n</h4>
+                    </div>
+                    <div class="info">
+                        <p>Wind</p>
+                        <h4 class="wind-speed">3km/h</h4>
+                    </div>
+                    <div class="info">
+                        <p>Humidity</p>
+                        <h4 class="humidity">80%</h4>
+                    </div>
+                    <div class="info">
+                        <p>Visibility</p>
+                        <h4 class="vis">4km</h4>
+                    </div>
+                    <div class="info">
+                        <p>Pressure</p>
+                        <h4 id="press">1003mb</h4>
+                    </div>
+                </div>
+                <div class="more-info">
+                    <div class="info">
+                        <p>Dew point</p>
+                        <h4 class="dew">90</h4>
+                    </div>
+                    <div class="info">
+                        <p>Feels like</p>
+                        <h4 class="feels">28&deg;C</h4>
+                    </div>
+                    <div class="info">
+                        <p>Precipitation</p>
+                        <h4 id="percep">0%</h4>
+                    </div>
+                    <div class="info">
+                        <p>UV</p>
+                        <h4 id="uv">High 6</h4>
+                    </div>
+                    <div class="info">
+                        <p>Temperature&deg;F</p>
+                        <h4 class="tempf">68&deg;F</h4>
+                    </div>
+                </div>
+            </div>
+            </section>
+            <div class="box two">
+                <div class="extra-info">
+                    <h3>Humidity</h3>
+                    <section id="extra-info-sec">
+                        <div class="humidity-img"></div>
+                        <div class="humidity-data">
+                            <h3 class="humidity">75%</h3>
+                            <p>Humid</p>
+                            <h3 class="dew">27&deg;C</h3>
+                            <p>Dew point</p>
+                        </div>
+                    </section>
+                </div>
+                <div class="extra-info">
+                    <h3>Wind</h3>
+                    <section id="extra-info-sec">
+                        <div class="humidity-img wind"></div>
+                        <div class="humidity-data">
+                            <h3 class="wind-speed">10km/h</h3>
+                            <p>Wind Speed</p>
+                            <h3 id="wind-gust">26km/h</h3>
+                            <p>Wind Gust</p>
+                        </div>
+                    </section>
+                </div>
+                <div class="extra-info">
+                    <h3>AQI</h3>
+                    <section id="extra-info-sec">
+                        <div class="humidity-img aqi"></div>
+                        <div class="humidity-data">
+                            <h3>Moderate</h3>
+                            <p class="air-quality">35.7 µg/m³</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+            <div class="box three">
+                <div class="forcast-box">
+                    <div class="forcast-head">
+                        <h4 id="day-1">Sun</h4>
+                        <h4 id="date-1">11</h4>
+                    </div>
+                    <div class="forcast-img icon-1"></div>
+                    <h3 id="forc-temp-1">23&deg;C</h3>
+                </div>
+                <div class="forcast-box">
+                    <div class="forcast-head">
+                        <h4 id="day-2">Mon</h4>
+                        <h4 id="date-2">12</h4>
+                    </div>
+                    <div class="forcast-img sunny icon-2"></div>
+                    <h3 id="forc-temp-2">30&deg;C</h3>
+                </div>
+                <div class="forcast-box">
+                    <div class="forcast-head">
+                        <h4 id="day-3">Tue</h4>
+                        <h4 id="date-3">13</h4>
+                    </div>
+                    <div class="forcast-img rainy-day icon-3"></div>
+                    <h3 id="forc-temp-3">41&deg;C</h3>
+                </div>
+                <div class="forcast-box">
+                    <div class="forcast-head">
+                        <h4 id="day-4">Wed</h4>
+                        <h4 id="date-4">14</h4>
+                    </div>
+                    <div class="forcast-img lighting icon-4"></div>
+                    <h3 id="forc-temp-4">32&deg;C</h3>
+                </div>
+                <div class="forcast-box">
+                    <div class="forcast-head">
+                        <h4 id="day-5">Wed</h4>
+                        <h4 id="date-5">14</h4>
+                    </div>
+                    <div class="forcast-img icon-5"></div>
+                    <h3 id="forc-temp-5">32&deg;C</h3>
+                </div>
+                <div class="forcast-box">
+                    <div class="forcast-head">
+                        <h4 id="day-6">Wed</h4>
+                        <h4 id="date-6">14</h4>
+                    </div>
+                    <div class="forcast-img icon-6"></div>
+                    <h3 id="forc-temp-6">32&deg;C</h3>
+                </div>
+                <div class="forcast-box">
+                    <div class="forcast-head">
+                        <h4 id="day-7">Wed</h4>
+                        <h4 id="date-7">14</h4>
+                    </div>
+                    <div class="forcast-img icon-7"></div>
+                    <h3 id="forc-temp-7">32&deg;C</h3>
+                </div>
+            </div>
+            <div class="four">
+                <div class="extra-info">
+                    <h3>Feels like</h3>
+                    <section id="extra-info-sec">
+                        <div class="humidity-img feels-like"></div>
+                        <div class="humidity-data">
+                            <h3 class="feels">27&deg;C</h3>
+                            <p>RealFeel</p>
+                            <h3 id="wind-chill">23&deg;C</h3>
+                            <p>Wind chill</p>
+                        </div>
+                    </section>
+                </div>
+                <div class="extra-info">
+                    <h3>Visibility</h3>
+                    <section id="extra-info-sec">
+                        <div class="humidity-img visibility"></div>
+                        <div class="humidity-data">
+                            <h3 class="vis">4km</h3>
+                            <p>Range</p>
+                            <h3>Clear</h3>
+                            <p>Status</p>
+                        </div>
+                    </section>
+                </div>
+                <div class="extra-info">
+                    <h3>Temprature in &deg;F</h3>
+                    <section id="extra-info-sec">
+                        <div class="humidity-img forenhite"></div>
+                        <div class="humidity-data">
+                            <h3 class="tempf">68&deg;F</h3>
+                            <p>Fahrenheit</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+        </div>
+    </main>
+    <footer>
+        <hr>
+        <div class="footer">
+            <div class="link-con">
+                <!-- link-1 -->
+                <div class="link-sec">
+                    <p>Company</p>
+                    <a href="#">About</a>
+                    <a href="#">Jobs</a>
+                    <a href="#">For the Record</a>
+                </div>
+                <!-- link-2 -->
+                <div class="link-sec">
+                    <p>Communities</p>
+                    <a href="#">For Weather</a>
+                    <a href="#">Develpers</a>
+                    <a href="#">Advertising</a>
+                    <a href="#">Investors</a>
+                    <a href="#">Vendors</a>
+                </div>
+                <!-- link-3 -->
+                <div class="link-sec">
+                    <p>Useful links</p>
+                    <a href="#">Support</a>
+                    <a href="#">Free Mobile App</a>
+                    <a href="#">Popular by Country</a>
+                </div>
+                <!-- link-4 -->
+                <div class="link-sec">
+                    <p>SkyCast Plans</p>
+                    <a href="#">Premimum Individual</a>
+                    <a href="#">Premimum Family</a>
+                    <a href="#">Premimum Student</a>
+                    <a href="#">Skycast Free</a>
+                </div>
+                <!-- link-5 -->
+                <div class="link-sec social-con">
+                    <div class="social-link">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="social-link">
+                        <i class="fa-brands fa-twitter"></i>
+                    </div>
+                    <div class="social-link">
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="copy-right">
+            <p>&copy; 2025 Weather app</p>
+            <p>Made with &hearts; by Ayan Alam</p>
+        </div>
+    </footer>
+    <script src="weather.js"></script>
+</body>
+</html>
